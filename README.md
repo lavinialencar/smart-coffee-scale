@@ -1,8 +1,12 @@
 # smart-coffee-scale
 
+[![CAFUAÇU Scale: pick the taste, it guides every pour on screen. Waitlist open.](docs/banner.png)](https://lavinialencar.com.br/en/lab/balanca/)
+
 A pour-over coffee scale that guides the brew from the scale itself: it builds the recipe from the taste you want, tells you when to pour and how much, and learns from the last cup. No phone needed.
 
-**[See the live demo page →](https://lavinialencar.com.br/en/lab/smart-coffee-scale/)**
+**[Brew a coffee on the real firmware and join the waitlist →](https://lavinialencar.com.br/en/lab/balanca/)**
+
+The scale is called **CAFUAÇU Scale** (Balança CAFUAÇU in Portuguese): CAFUAÇU, the coffee brand, designs it and Tekko Studio models and prints it. The pre-order opens when the waitlist reaches 50 people.
 
 > **Status: firmware running in simulation.** Weighing, calibration, the screen and the guided 4:6 brew run on an ESP32-S3 in the Wokwi simulator and are tested on every change. Next step is the first prototype on the bench, then the enclosure in Fusion, printed on a Bambu Lab P2S.
 
@@ -29,10 +33,10 @@ Scales like the Acaia Pearl S and Fellow Tally Pro already guide pours. What is 
 | MCU | ESP32-S3 (Wi-Fi + Bluetooth) |
 | Load cell | 500 g + HX711, ±0.2 g |
 | Display | 2.8" IPS, 320×240, tilted 10° into the body |
-| Input | 2 capacitive touch buttons |
+| Input | magnetic knob that lifts off to wash (AS5600 under the lid) + big key on a silicone membrane |
 | Power | 800 mAh LiPo, USB-C charging |
 | Sound | passive buzzer, low volume |
-| Body | 116 × 152 × 21.5 mm, PETG |
+| Body | 116 × 152 × 22 mm, PETG, four colors (Radio, Synth, Night, Navy) |
 
 Built on the shoulders of open projects: [WeighMyBru²](https://github.com/031devstudios/weighmybru2) as the technical base and the [Decent Open Scale](https://github.com/decentespresso/openscale) protocol for app compatibility.
 
