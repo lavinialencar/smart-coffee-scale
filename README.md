@@ -1,12 +1,12 @@
 # smart-coffee-scale
 
-[![CAFUAÇU Scale: pick the taste, it guides every pour on screen. Waitlist open.](docs/banner.png)](https://lavinialencar.com.br/en/lab/balanca/)
+[![CAFUAÇU Scale: pick the taste, it guides every pour on screen. Pre-order in batches.](docs/banner.png)](https://lavinialencar.com.br/en/lab/balanca/)
 
 A pour-over coffee scale that guides the brew from the scale itself: it builds the recipe from the taste you want, tells you when to pour and how much, and learns from the last cup. No phone needed.
 
-**[Brew a coffee on the real firmware and join the waitlist →](https://lavinialencar.com.br/en/lab/balanca/)**
+**[Brew a coffee on the real firmware and reserve one in Batch 1 →](https://lavinialencar.com.br/en/lab/balanca/)**
 
-The scale is called **CAFUAÇU Scale** (Balança CAFUAÇU in Portuguese): CAFUAÇU, the coffee brand, designs it and Tekko Studio models and prints it. The pre-order opens when the waitlist reaches 50 people.
+The scale is called **CAFUAÇU Scale** (Balança CAFUAÇU in Portuguese): CAFUAÇU, the coffee brand, designs it and Tekko Studio models and prints it. The pre-order runs in batches: Batch 1 has 20 units, reserved now and paid when the batch goes to assembly.
 
 > **Status: firmware running in simulation.** Weighing, calibration, the screen and the guided 4:6 brew run on an ESP32-S3 in the Wokwi simulator and are tested on every change. Next step is the first prototype on the bench, then the enclosure in Fusion, printed on a Bambu Lab P2S.
 
